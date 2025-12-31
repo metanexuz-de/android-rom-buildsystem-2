@@ -1,0 +1,7 @@
+{
+  "name": "Sanders Rom Forge",
+  "description": "A high-fidelity simulator for building Android 10 Custom ROMs for the Motorola XT1805 (Sanders). Configure repositories, monitor neon-styled build logs, and interact with a virtual build environment.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
